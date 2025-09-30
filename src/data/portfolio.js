@@ -24,7 +24,6 @@ export const skills = {
   "☁️ DevOps & Tools": [
     "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg",
     "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg",
-    "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original.svg",
     "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg",
     "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg",
     "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg",
