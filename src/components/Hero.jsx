@@ -6,10 +6,10 @@ import { personalInfo } from '../data/portfolio'
 const Hero = () => {
   const [currentRole, setCurrentRole] = useState(0)
   const roles = [
-    "AWS & Full Stack Developer.",
-    "Cloud-Native Enthusiast.",
+    "Software Engineer.",
+    "React Native Developer.",
+    "Full Stack Developer.",
     "MERN Stack Specialist.",
-    "DevOps & AI Enthusiast.",
     "Problem Solver."
   ]
 
@@ -96,36 +96,7 @@ const Hero = () => {
             </a>
           </motion.div>
 
-          {/* Social Links */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 1 }}
-            className="flex gap-4 pt-4"
-          >
-            <a
-              href={personalInfo.github}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="p-3 rounded-full bg-white/10 backdrop-blur-md hover:bg-white/20 transition-all duration-300 hover:scale-110"
-            >
-              <Github size={24} />
-            </a>
-            <a
-              href={personalInfo.linkedin}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="p-3 rounded-full bg-white/10 backdrop-blur-md hover:bg-white/20 transition-all duration-300 hover:scale-110"
-            >
-              <Linkedin size={24} />
-            </a>
-            <a
-              href={`mailto:${personalInfo.email}`}
-              className="p-3 rounded-full bg-white/10 backdrop-blur-md hover:bg-white/20 transition-all duration-300 hover:scale-110"
-            >
-              <Mail size={24} />
-            </a>
-          </motion.div>
+
         </motion.div>
 
         {/* Right Content - Image */}

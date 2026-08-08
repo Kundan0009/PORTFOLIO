@@ -25,7 +25,8 @@ const Navigation = ({ activeSection }) => {
       initial={{ x: 100, opacity: 0 }}
       animate={{ x: 0, opacity: 1 }}
       transition={{ duration: 0.5, delay: 0.2 }}
-      className="fixed right-6 top-1/2 -translate-y-1/2 z-50 flex flex-col gap-4"
+      className="fixed right-4 z-50 flex flex-col gap-2"
+      style={{ top: '50%', transform: 'translateY(-50%)' }}
     >
       {navItems.map((item) => {
         const Icon = item.icon
@@ -35,17 +36,17 @@ const Navigation = ({ activeSection }) => {
           <motion.button
             key={item.id}
             onClick={() => scrollToSection(item.id)}
-            className={`group relative p-3 rounded-full transition-all duration-300 ${
+            className={`group relative p-2 rounded-full transition-all duration-300 ${
               isActive
                 ? 'bg-gradient-to-r from-primary-500 to-accent-400 shadow-lg shadow-primary-500/25'
-                : 'bg-white/10 backdrop-blur-md hover:bg-white/20'
+                : 'bg-gray-800/80 backdrop-blur-md border border-gray-700 hover:bg-gray-700'
             }`}
             whileHover={{ scale: 1.1 }}
             whileTap={{ scale: 0.95 }}
             title={item.label}
           >
             <Icon 
-              size={20} 
+              size={16} 
               className={`transition-colors duration-300 ${
                 isActive ? 'text-white' : 'text-gray-300 group-hover:text-white'
               }`} 

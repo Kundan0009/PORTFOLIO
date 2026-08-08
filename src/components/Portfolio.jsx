@@ -12,6 +12,7 @@ const Portfolio = () => {
   const filters = [
     { id: 'all', label: 'All Projects' },
     { id: 'fullstack', label: 'Full Stack' },
+    { id: 'mobile', label: 'Mobile' },
     { id: 'cloud', label: 'Cloud/AWS' },
     { id: 'frontend', label: 'Frontend' },
   ]

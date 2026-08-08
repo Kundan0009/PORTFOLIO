@@ -31,10 +31,10 @@ const About = () => {
           >
             <h3 className="text-2xl font-semibold gradient-text">Who I Am</h3>
             <p className="text-gray-300 leading-relaxed text-lg">
-              I'm Kundan Kumar, a Computer Science undergrad at JNTUK with a strong focus on AWS Cloud and full-stack development. I specialize in building real-time applications using modern tools like Docker, Kubernetes, MongoDB, and React, and have completed over 50+ web projects.
+              I'm Kundan Kumar, a Computer Science undergrad at JNTUK (CGPA: 7.51) with 6 months of professional experience building cross-platform mobile apps and full-stack web applications. Shipped production apps at Soft Designers Pvt. Ltd. using React Native for iOS/Android.
             </p>
             <p className="text-gray-400 leading-relaxed">
-              My passion lies in creating scalable, efficient solutions that solve real-world problems. I'm constantly learning new technologies and best practices to stay at the forefront of web development and cloud computing.
+              Strong problem-solving skills with 250+ DSA problems solved on LeetCode, 5★ in Java & Python on HackerRank, and completed a 50-day SQL challenge streak.
             </p>
             
             <motion.a

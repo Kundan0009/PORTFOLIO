@@ -103,32 +103,9 @@ const Contact = () => {
             </div>
 
             <div className="space-y-6">
-              <ContactItem
-                icon={Mail}
-                label="Email"
-                value={personalInfo.email}
-                href={`mailto:${personalInfo.email}`}
-              />
-              <ContactItem
-                icon={Linkedin}
-                label="LinkedIn"
-                value="linkedin.com/in/mrkundankumar"
-                href={personalInfo.linkedin}
-              />
-              <ContactItem
-                icon={Github}
-                label="GitHub"
-                value="github.com/Kundan0009"
-                href={personalInfo.github}
-              />
             </div>
 
-            {/* Social Links */}
-            <div className="flex gap-4 pt-6">
-              <SocialLink href={personalInfo.github} icon={Github} />
-              <SocialLink href={personalInfo.linkedin} icon={Linkedin} />
-              <SocialLink href={`mailto:${personalInfo.email}`} icon={Mail} />
-            </div>
+
           </motion.div>
 
           {/* Contact Form */}
